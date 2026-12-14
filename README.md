@@ -1,128 +1,184 @@
-# Hello, I'm Vasu Krishna 👨‍💻
+<div align="center">
 
-**Full Stack Developer** | **Java & Data Structures Specialist** | **Problem Solver**
+# 👋 Hey, I'm Vasu Krishna Gatte!
 
-> Passionate about creating scalable, efficient solutions and contributing to meaningful projects that make a difference.
+### 💻 Java Full Stack Developer | Software Engineer
 
-<img align="right" alt="Developer" width="350" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Java+Developer+%E2%98%95;Spring+Boot+Developer+%F0%9F%9A%80;React+Developer+%E2%9A%9B%EF%B8%8F;Building+Real-World+Applications+%F0%9F%92%BB;Always+Learning+Something+New+%F0%9F%8C%B1" alt="Typing SVG" />
 
-## 🎯 About Me
-- 🔭 Currently working on **full-stack web applications** using modern technologies
-- 🌱 Continuously learning **advanced Java concepts** and **system design patterns**
-- 👯 Open to collaborating on **open-source projects** and **innovative web solutions**
-- 💬 Ask me about **Java**, **Spring Boot**, **React**, or **data structures & algorithms**
-- ⚡ Fun fact: I believe in writing clean, maintainable code that tells a story
+<br/>
+
+<a href="https://vasukrishnadev.vercel.app/">
+<img src="https://img.shields.io/badge/🌐_PORTFOLIO-Visit_My_Website-blue?style=for-the-badge"/>
+</a>
+<a href="https://www.linkedin.com/in/vasu-krishna-gatte">
+<img src="https://img.shields.io/badge/LINKEDIN-Connect_Me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+</div>
 
 ---
 
-## 🛠️ Technical Stack
+<img align="right" alt="Coding Animation" width="350" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif"/>
 
-### **Languages**
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+## 👨‍💻 About Me
 
-### **Frontend Development**
-![React](https://img.shields.io/badge/React-20232a?style=for-the-badge&logo=react&logoColor=61DAFB)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white)
+Hey there! I'm Vasu, a 2025 Computer Science Engineering graduate passionate about software development and building meaningful applications.
 
-### **Backend Development**
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+- ☕ Java is my primary programming language.
+- 🌱 Currently strengthening my skills in Java and Spring Boot.
+- ⚛️ Interested in Full Stack Development.
+- 🤖 Exploring Artificial Intelligence and Generative AI.
+- 🚀 Love building practical projects and solving coding challenges.
+- 🤝 Open to collaborations, internships and software development opportunities.
 
-### **Databases & Cloud**
-![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+<br clear="right"/>
 
 ---
 
-## 📈 GitHub Analytics
+## 🛠️ Tech Stack & Tools
 
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=VASU-GATTE&show_icons=true&theme=dark&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VASU-GATTE&layout=compact&langs_count=8&theme=dark"/>
-</div>
+### 💻 Programming Languages
 
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=VASU-GATTE&theme=dark&hide_border=false"/>
-</div>
+<p>
+<img src="https://skillicons.dev/icons?i=java,python,javascript,mysql" />
+</p>
+
+### 🎨 Frontend Development
+
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap" />
+</p>
+
+### ⚙️ Backend Development
+
+<p>
+<img src="https://skillicons.dev/icons?i=spring,hibernate,nodejs" />
+</p>
+
+### 🗄️ Database & Development Tools
+
+<p>
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,git,github,postman,idea,vscode" />
+</p>
 
 ---
 
 ## 🚀 Featured Projects
 
-## 📚 [Library Management System](https://github.com/VASU-GATTE/Library_Management_System)
+### 🤖 Smart Study Assistant
 
-**Java | JSP | Hibernate | MySQL**
+An AI-powered learning platform that transforms study materials into summaries and interactive quizzes.
 
-- Developed a web-based system for managing books, users, and transactions
-- Implemented book issue/return with real-time availability tracking
-- Designed role-based authentication for Admin and Users
-- Utilized Hibernate ORM with MySQL for efficient data handling
+**Technologies:** Java | Spring Boot | React.js | MySQL | Gemini API
 
-### 🤖 [AI Virtual Assistant](https://github.com/VASU-GATTE/Virtual_Assistant_using_Python-Nlp_and_LLMs)
-**Python | AI/ML | Voice Recognition**
-- Built intelligent voice-activated assistant with natural language processing
-- Integrated multiple APIs for weather, news, and task automation
-- Implemented speech-to-text and text-to-speech functionalities
+- 📄 Upload PDF and TXT study materials.
+- 🧠 Generate AI-powered summaries.
+- ❓ Create interactive quizzes from uploaded notes.
+- 📊 Save and track quiz results.
+- 🔗 Integrated frontend and backend using REST APIs.
 
-### 👨‍💼 [Employee Management System](https://github.com/VASU-GATTE/Emp_Management)
-
-**Java | OOP | Exception Handling | Layered Architecture**
-
-- Built a console-based system to manage employee records (CRUD operations)
-- Implemented layered design with Controller, Service, and Model classes
-- Designed custom exception handling with EmployeeNotFoundException
-- Applied OOP principles and interfaces for clean, modular, and maintainable code
----
-
-## 🎓 Professional Development
-
-### **Certifications & Training**
-- ☁️ **Zero Trust Cloud Security** — Zscaler (AICTE Eduskills) *2024*
-- 🤖 **RPA Developer Foundation** — UiPath (Eduskills) *2024*
-- 📱 **Android Development** — Google Virtual Internship *2023*
-- 💻 **Full Stack Development** — BlackBucks & Excelr *2023*
-
-### **Key Skills Developed**
-- **Problem Solving**: Advanced data structures & algorithms
-- **System Design**: Scalable architecture patterns
-- **Code Quality**: Test-driven development, clean code principles
-- **Collaboration**: Agile methodologies, version control, code reviews
+🔗 **[View Project Repository](https://github.com/VASU-GATTE/Smart-Study-Assistant)**
 
 ---
 
-## 🏆 Achievements & Goals
+### 📚 Library Management System
 
-- 🌟 **500+** problems solved across various coding platforms
-- 🚀 Built **10+** end-to-end projects with modern tech stack
-- 📚 Continuous learner with **5+** professional certifications
-- 🎯 **2024 Goal**: Contribute to major open-source projects and master system design
+A web-based application for managing books, users and library transactions.
+
+**Technologies:** Java | JSP | Hibernate | MySQL
+
+- Developed book management functionality.
+- Implemented book issue and return operations.
+- Designed role-based authentication.
+- Integrated Hibernate ORM with MySQL.
+
+🔗 **[View Project Repository](https://github.com/VASU-GATTE/Library_Management_System)**
 
 ---
 
-## 🌐 Let's Connect
+### 🤖 AI Virtual Assistant
+
+A Python-based voice assistant that uses NLP and APIs to perform useful tasks.
+
+**Technologies:** Python | NLP | Voice Recognition | APIs
+
+- Built a voice-activated virtual assistant.
+- Integrated APIs for weather and news.
+- Implemented speech-to-text and text-to-speech.
+
+🔗 **[View Project Repository](https://github.com/VASU-GATTE/Virtual_Assistant_using_Python-Nlp_and_LLMs)**
+
+---
+
+### 👨‍💼 Employee Management System
+
+A Java application for managing employee records using object-oriented programming.
+
+**Technologies:** Java | OOP | Exception Handling
+
+- Implemented CRUD operations.
+- Applied layered architecture.
+- Created custom exception handling.
+- Followed object-oriented programming principles.
+
+🔗 **[View Project Repository](https://github.com/VASU-GATTE/Emp_Management)**
+
+---
+
+## 📊 GitHub Analytics
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vasu-krishna-gatte)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vasugatte8@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/VASU-GATTE)
-[![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=todoist&logoColor=white)](#)
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=VASU-GATTE&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VASU-GATTE&layout=compact&theme=tokyonight&hide_border=true" />
+
+<br/><br/>
+
+<img width="65%" src="https://streak-stats.demolab.com?user=VASU-GATTE&theme=tokyonight&hide_border=true" />
 
 </div>
 
 ---
 
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=VasuKrishna&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
-</div>
+## 🎓 Certifications & Training
+
+- ☁️ Zero Trust Cloud Security – Zscaler (AICTE Eduskills)
+- 🤖 RPA Developer Foundation – UiPath (Eduskills)
+- 📱 Android Development – Google Virtual Internship
+- 💻 Full Stack Development – BlackBucks & ExcelR
+
+---
+
+## 🤝 Let's Connect!
 
 <div align="center">
-  <i>💡 "Clean code always looks like it was written by someone who cares." - Robert C. Martin</i>
+
+<a href="https://vasukrishnadev.vercel.app/">
+<img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
+
+<a href="https://www.linkedin.com/in/vasu-krishna-gatte">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="mailto:vasugatte8@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://github.com/VASU-GATTE">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=VASU-GATTE&label=PROFILE+VIEWS&color=36BCF7&style=for-the-badge" />
+
+<br/><br/>
+
+### 💭 "First, solve the problem. Then, write the code."
+
+**Thanks for visiting my GitHub profile! ⭐**
+
 </div>
