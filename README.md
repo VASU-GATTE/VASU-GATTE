@@ -40,7 +40,6 @@ I primarily work with **Java, Spring Boot, React.js, and MySQL**, focusing on ba
 
 **Programming Languages**
 - Java
-- Python
 - JavaScript
 - SQL
 
